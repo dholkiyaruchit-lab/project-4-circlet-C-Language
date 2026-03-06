@@ -178,4 +178,4 @@ link:https://onlinegdb.com/stMo4KYD3
 
 # Author
 
-Ruchit Dholkiya
+Ruchit Dholakiya
